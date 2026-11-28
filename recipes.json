@@ -505,5 +505,54 @@
     "notes": "The short method is preserved without inventing a pressure-cooking time. Contains dairy from ghee; hing blends may contain wheat.",
     "nutrition": "Not yet calculated.",
     "collection": "Recipes on rotation"
+  },
+  {
+    "id": "no-knead-bread-overnight",
+    "title": "No Knead Bread (Overnight Version)",
+    "category": "Breads & breakfast",
+    "collection": "Recipes on rotation",
+    "yield_text": "1 loaf · Rise 12–18 hours · Bake 40–50 minutes · Cool at least 30 minutes",
+    "ingredients": [
+      "3¼ cups (425 g) all-purpose flour, plus extra for shaping",
+      "2 tsp fine sea salt",
+      "½ tsp active dry yeast",
+      "1½ cups warm water (about 110°F)"
+    ],
+    "steps": [
+      "Mix: Stir the flour, salt and yeast together in a large bowl. Add the warm water and stir until evenly combined with no large streaks of flour. The dough should look loose and shaggy.",
+      "Rise: Cover the bowl with plastic wrap or beeswrap. Rest at room temperature for 12–18 hours.",
+      "Shape: Transfer the dough to a well-floured surface. Fold the outer edges up and into the center several times until the dough feels tighter and holds a round shape. Sprinkle with extra flour as needed. Lightly flour the top, then flip onto parchment paper with the smooth side up. Shape into an even circle, lightly flour again and cover loosely.",
+      "Heat: Put the Dutch oven in the cold oven and heat both to 450°F. Allow 20–30 minutes for heating while the dough rests. If the dough spreads too much, gently reshape into a tighter ball before baking.",
+      "Bake covered: Wearing oven mitts, carefully remove the hot Dutch oven. Lift the dough by the parchment and lower both into the pot. Cover and bake for 30 minutes.",
+      "Bake uncovered: Remove the lid and bake for another 10–20 minutes, until the crust reaches your preferred golden color and crispness.",
+      "Cool: Lift the bread onto a wire rack using the parchment. Cool for at least 30 minutes before slicing."
+    ],
+    "notes": "Author credit supplied: Ali. Equipment: large mixing bowl, wooden spoon or spatula, plastic wrap or beeswrap, parchment paper, Dutch oven with lid, oven mitts and wire cooling rack. The supplied recipe specifies a non-enameled Dutch oven. For an enameled Dutch oven, the supplied notes advise cleaning it thoroughly to avoid baked-on grease stains and heating it gradually with the oven rather than putting it into an already-hot oven. Follow the pot and lid manufacturer's temperature and preheating limits. Contains wheat. Timing clarification: the supplied header lists 18 hours prep, 30 minutes cooking and 18 hours 30 minutes total. The actual baking instructions call for 30 minutes covered plus 10–20 minutes uncovered (40–50 minutes total), with preheating and cooling in addition. See the separate Faster (2-Hour) No Knead Bread entry for the alternate version.",
+    "nutrition": "Not supplied."
+  },
+  {
+    "id": "no-knead-bread-faster",
+    "title": "Faster (2-Hour) No Knead Bread",
+    "category": "Breads & breakfast",
+    "collection": "Recipes on rotation",
+    "yield_text": "1 loaf · Rise 1 hour · Bake 40–50 minutes · Cool at least 30 minutes",
+    "ingredients": [
+      "3¼ cups (430 g) all-purpose flour, plus extra for shaping",
+      "2 tsp fine sea salt",
+      "1 tsp honey or granulated sugar",
+      "1 packet (7 g; 2¼ tsp) active dry yeast",
+      "1⅓ cups warm water (about 110°F)"
+    ],
+    "steps": [
+      "Mix: Stir together the flour, salt, sugar (if using) and yeast in a large bowl. Add the warm water and honey (if using instead of sugar). Stir until evenly mixed with no large flour streaks. The dough should be loose and shaggy.",
+      "Rise: Cover with plastic wrap or beeswrap. Rest at room temperature for 1 hour, until doubled in size.",
+      "Shape: Transfer the dough to a well-floured surface. Fold the outer edges up and into the center several times until the dough feels tighter and holds a round shape. Sprinkle with extra flour as needed. Lightly flour the top, then flip onto parchment paper with the smooth side up. Shape into an even circle, lightly flour again and cover loosely.",
+      "Heat: Put the Dutch oven in the cold oven and heat both to 450°F. Allow 20–30 minutes for heating while the dough rests. If the dough spreads too much, gently reshape into a tighter ball before baking.",
+      "Bake covered: Wearing oven mitts, carefully remove the hot Dutch oven. Lift the dough by the parchment and lower both into the pot. Cover and bake for 30 minutes.",
+      "Bake uncovered: Remove the lid and bake for another 10–20 minutes, until the crust reaches your preferred golden color and crispness.",
+      "Cool: Lift the bread onto a wire rack using the parchment. Cool for at least 30 minutes before slicing."
+    ],
+    "notes": "Author credit supplied: Ali. Alternate version supplied with No Knead Bread (Overnight Version). Equipment: large mixing bowl, wooden spoon or spatula, plastic wrap or beeswrap, parchment paper, Dutch oven with lid, oven mitts and wire cooling rack. The supplied recipe specifies a non-enameled Dutch oven. For an enameled Dutch oven, the supplied notes advise cleaning it thoroughly to avoid baked-on grease stains and heating it gradually with the oven rather than putting it into an already-hot oven. Follow the pot and lid manufacturer's temperature and preheating limits. Contains wheat. The supplied title calls this a 2-hour version; allow additional time for cooling. The flour weight (430 g) and water amount differ from the overnight version and are retained as supplied.",
+    "nutrition": "Not supplied."
   }
 ]
