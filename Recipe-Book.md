@@ -525,8 +525,8 @@ Recipes on rotation
 
 ### Ingredients
 - 3¼ cups (425 g) all-purpose flour, plus extra for shaping
-- 2 tsp fine sea salt
-- ½ tsp active dry yeast
+- 2 tsp fine sea salt or 1½ tsp table salt
+- ½ tsp active dry yeast or ¼ tsp instant yeast
 - 1½ cups warm water (about 110°F)
 
 ### Method
