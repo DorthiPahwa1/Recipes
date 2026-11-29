@@ -554,5 +554,120 @@
     ],
     "notes": "Author credit supplied: Ali. Alternate version supplied with No Knead Bread (Overnight Version). Equipment: large mixing bowl, wooden spoon or spatula, plastic wrap or beeswrap, parchment paper, Dutch oven with lid, oven mitts and wire cooling rack. The supplied recipe specifies a non-enameled Dutch oven. For an enameled Dutch oven, the supplied notes advise cleaning it thoroughly to avoid baked-on grease stains and heating it gradually with the oven rather than putting it into an already-hot oven. Follow the pot and lid manufacturer's temperature and preheating limits. Contains wheat. The supplied title calls this a 2-hour version; allow additional time for cooling. The flour weight (430 g) and water amount differ from the overnight version and are retained as supplied.",
     "nutrition": "Not supplied."
+  },
+  {
+    "id": "indian-onion-masala",
+    "title": "Indian Onion Masala (Instant Pot)",
+    "category": "Sauces & dressings",
+    "collection": "Recipes on rotation",
+    "yield_text": "Single: about 5¼ cups · Double: about 10½ cups · Triple: about 15¾ cups (estimated)",
+    "source": {
+      "name": "Ashley, My Heart Beets — Indian Onion Masala",
+      "url": "https://myheartbeets.com/indian-onion-masala/"
+    },
+    "ingredients": [
+      "Neutral oil: ½ cup",
+      "Yellow onions, diced: 2 lb (about 6)",
+      "Garlic, chopped: 1 head (about 12 cloves)",
+      "Ginger, chopped: 2-inch piece",
+      "Roma tomatoes, chopped: 2 lb (about 9)",
+      "OR canned diced tomatoes, including juice: 2 × 14.5-oz cans",
+      "Water: ¼ cup",
+      "Ground coriander: 3 tbsp",
+      "Paprika: 1 tbsp",
+      "Ground cumin: ½ tsp",
+      "Turmeric: ½ tsp",
+      "Cayenne: ¼ tsp"
+    ],
+    "ingredient_batches": {
+      "headers": [
+        "Ingredient",
+        "Single (1×)",
+        "Double (2×)",
+        "Triple (3×)"
+      ],
+      "rows": [
+        [
+          "Neutral oil",
+          "½ cup",
+          "1 cup",
+          "1½ cups"
+        ],
+        [
+          "Yellow onions, diced",
+          "2 lb (about 6)",
+          "4 lb (about 12)",
+          "6 lb (about 18)"
+        ],
+        [
+          "Garlic, chopped",
+          "1 head (about 12 cloves)",
+          "2 heads (about 24 cloves)",
+          "3 heads (about 36 cloves)"
+        ],
+        [
+          "Ginger, chopped",
+          "2-inch piece",
+          "4-inch piece",
+          "6-inch piece"
+        ],
+        [
+          "Roma tomatoes, chopped",
+          "2 lb (about 9)",
+          "4 lb (about 18)",
+          "6 lb (about 27)"
+        ],
+        [
+          "OR canned diced tomatoes, including juice",
+          "2 × 14.5-oz cans",
+          "4 × 14.5-oz cans",
+          "6 × 14.5-oz cans"
+        ],
+        [
+          "Water",
+          "¼ cup",
+          "½ cup",
+          "¾ cup"
+        ],
+        [
+          "Ground coriander",
+          "3 tbsp",
+          "6 tbsp (⅜ cup)",
+          "9 tbsp (½ cup + 1 tbsp)"
+        ],
+        [
+          "Paprika",
+          "1 tbsp",
+          "2 tbsp",
+          "3 tbsp"
+        ],
+        [
+          "Ground cumin",
+          "½ tsp",
+          "1 tsp",
+          "1½ tsp"
+        ],
+        [
+          "Turmeric",
+          "½ tsp",
+          "1 tsp",
+          "1½ tsp"
+        ],
+        [
+          "Cayenne",
+          "¼ tsp",
+          "½ tsp",
+          "¾ tsp"
+        ]
+      ]
+    },
+    "steps": [
+      "On Sauté (highest heat), heat oil; brown onions 15–20 minutes, stirring as needed.",
+      "Stir in ginger and garlic; cook 1–2 minutes. Add tomatoes; cook 3–5 minutes. Add water, scraping the bottom clean.",
+      "Mix in spices. Seal; pressure-cook on High for 5 minutes. Allow natural pressure release.",
+      "Blend to your preferred texture. Cool; refrigerate, then freeze in ¼-cup portions."
+    ],
+    "notes": "Choose fresh OR canned tomatoes, not both. Weights are more reliable than vegetable counts. Salt is not listed in the source. Double/triple amounts and yields are calculated; evaporation affects yield. Larger quantities may need separate batches: stay below your cooker's maximum-fill line. Keep the 5-minute pressure time per batch; sautéing and pressurizing may take longer.",
+    "nutrition": "Not calculated."
   }
 ]

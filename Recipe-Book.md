@@ -1,5 +1,5 @@
 # My Recipe Book
-18 selected recipes. Updated November 4, 2026.
+19 selected recipes. Updated November 4, 2026.
 ## Contents
 - Chicken & vegetable meatballs
 - Roasted tomato, sweet potato & pepper sauce
@@ -19,12 +19,14 @@
 - Masala khichadi (non-Konkanastha)
 - No Knead Bread (Overnight Version)
 - Faster (2-Hour) No Knead Bread
+- Indian Onion Masala (Instant Pot)
 
 ## Chicken & vegetable meatballs
 25 meatballs
 Original selections
 
 ### Ingredients
+
 - 1½ lb chicken breast, minced
 - 1 large zucchini, grated and squeezed dry
 - ½ carrot, grated
@@ -35,6 +37,7 @@ Original selections
 - Spices and salt — amounts not recorded
 
 ### Method
+
 1. Combine the ingredients and shape into 25 meatballs.
 2. Bake until cooked through. The original oven temperature and cooking time were not recorded.
 Contains egg and wheat when made with regular panko. Seasoning amounts need to be added.
@@ -47,6 +50,7 @@ Earlier estimate: 49 kcal and 6.6 g protein per meatball; not recalculated for t
 Original selections
 
 ### Ingredients
+
 - 4 Roma tomatoes
 - A handful of garlic cloves — exact amount not recorded
 - 2 small sweet potatoes
@@ -59,6 +63,7 @@ Original selections
 - 1 tsp ricotta per serving
 
 ### Method
+
 1. Prepare the vegetables and toss with the 2 tbsp olive oil. Roast until tender and browned. Original oven temperature and timing were not recorded.
 2. Blend the roasted vegetables with the water, 1 tsp olive oil and cashews.
 3. Divide into 8 servings and add 1 tsp ricotta to each.
@@ -72,6 +77,7 @@ Earlier estimate per serving: 138 kcal; protein 3.4 g; carbohydrates 17.4 g; fat
 Original selections
 
 ### Ingredients
+
 - 2 lb chicken breast
 - 2 tsp ground cumin
 - 2 tsp ground coriander
@@ -94,6 +100,7 @@ Original selections
 - 1 tsp grated ginger, optional
 
 ### Method
+
 1. Warm the oil and gently bloom the spices for 30–45 seconds. Let cool before combining with the remaining marinade ingredients and chicken.
 2. Marinate in the refrigerator for 4–12 hours.
 3. Cook over high heat in batches until the chicken reaches 165°F internally. Rest 5 minutes before slicing.
@@ -107,6 +114,7 @@ Not yet calculated.
 Original selections
 
 ### Ingredients
+
 - Napa cabbage, thinly sliced — quantity not recovered
 - 2 tbsp lemon juice
 - 1 tbsp extra-virgin olive oil
@@ -116,6 +124,7 @@ Original selections
 - Salt and black pepper, to taste
 
 ### Method
+
 1. Whisk together all dressing ingredients.
 2. Toss with the sliced Napa cabbage and let stand for 5 minutes before serving.
 This preserves the alternative dressing selected for the turkey-burger meal. The complete original salad ingredient list was not recovered.
@@ -128,6 +137,7 @@ Not yet calculated.
 Original selections
 
 ### Ingredients
+
 - 100 g cooked sweet potato
 - 60 g raw kale
 - 40 g white flour plus 2 tbsp
@@ -136,6 +146,7 @@ Original selections
 - 1 tbsp extra-virgin olive oil
 
 ### Method
+
 Ingredient quantities and yield are recorded. The original preparation method and any added water were not recovered; add those before treating this as a complete cooking recipe. Contains wheat.
 
 ### Nutrition
@@ -146,6 +157,7 @@ Not yet calculated.
 Original selections
 
 ### Ingredients
+
 - ¾ cup (90 g) buckwheat flour
 - ¾ cup (90 g) oat flour
 - 120 g vanilla protein powder
@@ -166,6 +178,7 @@ Original selections
 - TOPPING: Orange extract — amount not recorded
 
 ### Method
+
 1. Mix the dry pancake ingredients.
 2. Mash the bananas and mix with the yogurt, almond milk, vanilla, lemon juice and olive oil.
 3. Combine wet and dry mixtures. Fold in the grated carrot and rest for 10 minutes.
@@ -181,6 +194,7 @@ Not yet calculated; protein powder and dairy brands will affect the result.
 Original selections
 
 ### Ingredients
+
 - 1 tsp coconut aminos
 - 1 heaping tsp hoisin sauce
 - 1 heaping tsp chili crisp or Lao Gan Ma
@@ -189,6 +203,7 @@ Original selections
 - 1 tsp lime juice
 
 ### Method
+
 1. Stir all ingredients together until combined.
 Mixing instruction supplied for clarity; ingredient amounts preserve your recorded version. Heaping teaspoons are approximate. Contains dairy and usually egg; wheat and soy depend on brands.
 
@@ -200,6 +215,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - 1 lb goat kheema
 - 1 large red onion, finely diced in a food processor
 - ½ small cabbage, finely chopped in a food processor
@@ -222,6 +238,7 @@ Recipes on rotation
 - Water as needed; reserve 1 cup noodle cooking water
 
 ### Method
+
 1. Put the kheema in a dry cooking pan. Add salt, a generous amount of black pepper, haldi, hot chili powder, Kashmiri chili powder, Worcestershire sauce, grated ginger and grated garlic. Mix and marinate for 15–20 minutes.
 2. Bring water to a boil and soak the rice noodles.
 3. Brown the kheema over high to medium-high heat until crispy. Transfer to a bowl.
@@ -245,6 +262,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - 1 medium onion, grated
 - 1 tbsp ginger–garlic paste
 - 2 tbsp corn flour
@@ -266,6 +284,7 @@ Recipes on rotation
 - Creamy onions and yogurt dip, to serve — recipes not supplied
 
 ### Method
+
 1. Mix the marinade ingredients into a thick paste.
 2. Add the chicken thighs and rub the marinade over them.
 3. Rest for 5–10 minutes, then air-fry for 15–18 minutes at 190°C, checking that the chicken reaches 165°F (74°C) internally.
@@ -281,6 +300,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - RICE: 2 cups cooked jasmine rice
 - RICE: 2 tbsp olive oil
 - RICE: 1 tbsp Lao Gan Ma spicy chili crisp
@@ -300,6 +320,7 @@ Recipes on rotation
 - ½ tbsp sesame seeds, to finish
 
 ### Method
+
 1. Preheat the oven to 400°F.
 2. Toss the already-cooked rice with the rice oil, chili crisp and soy sauce, and spread on a baking sheet. Bake for 25–45 minutes, stirring every 10 minutes; drier rice takes less time.
 3. Mix the dressing ingredients and set aside.
@@ -317,6 +338,7 @@ User-supplied, not independently verified: 451 kcal; protein 17 g; fat 26 g; car
 Recipes on rotation
 
 ### Ingredients
+
 - 1 lb ground pork
 - Garlic powder, for pork — optional annotation; amount not specified
 - Chinese BBQ seasoning — optional annotation; amount not specified
@@ -337,6 +359,7 @@ Recipes on rotation
 - Extra chili oil, for drizzling
 
 ### Method
+
 1. Soak the rice noodles in tap-hot water for 10 minutes while preparing the pork and sauce.
 2. If using, mix the pork with Chinese BBQ seasoning and garlic powder. Heat the oil in a large, wide pan over medium-high heat. Spread pork in one layer and leave undisturbed for 2–3 minutes until the bottom caramelizes. Break it apart and cook 3–4 minutes more until crisp at the edges and cooked through. Drain excess fat if needed, leaving about 1 tbsp in the pan. Remove the pork.
 3. Add the sauce garlic (or garlic powder), hoisin, soy sauce, chili oil, brown sugar, sesame oil and stock. Add oyster mushrooms if using. Bring to a simmer and reduce for 1–2 minutes until glossy and slightly thickened.
@@ -353,6 +376,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - ½ kg fish, pieces or fillets
 - 2 tbsp oil, or as needed
 - FIRST MARINADE: 1 tbsp ginger–garlic paste or grated ginger and garlic
@@ -370,6 +394,7 @@ Recipes on rotation
 - Sliced onion and grated carrot, to garnish
 
 ### Method
+
 1. Mix the first marinade ingredients into a paste. Taste and adjust before the marinade contacts raw fish.
 2. Pat the fish dry; make slits in thick fillets such as salmon if needed. Coat with marinade, adding 1 tsp water if necessary to help it spread. Set aside.
 3. Mix the second-coating ingredients. Coat both sides of the fish in this flour mixture.
@@ -387,6 +412,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - 1 large red or yellow onion, halved and sliced
 - 1 medium cauliflower (about 2 lb), cut into bite-size florets
 - 5 tbsp extra-virgin olive oil, divided
@@ -403,6 +429,7 @@ Recipes on rotation
 - About 6 cups water, for cooking lentils
 
 ### Method
+
 1. Heat the oven to 425°F.
 2. Put the onion and cauliflower on a large sheet pan. Toss with 4 tbsp olive oil, cumin, coriander, smoked paprika, salt and pepper. Spread in one layer and roast for 25–30 minutes, tossing halfway, until tender and caramelized.
 3. Meanwhile, put the lentils and garlic in a large pot and cover with about 6 cups water. Salt generously and bring to a boil. Reduce to medium and cook uncovered for 15–20 minutes, until just tender. Drain; toss in the colander or mash the hot garlic with the back of a spoon to break it apart.
@@ -418,6 +445,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - ⅓ cup plus 2 tbsp extra-virgin olive oil, divided
 - 2 tbsp red wine vinegar
 - 1 tsp minced garlic (1 small clove)
@@ -436,6 +464,7 @@ Recipes on rotation
 - 1 block halloumi (8 oz), patted dry and sliced ¾ inch thick
 
 ### Method
+
 1. Whisk ⅓ cup olive oil with the vinegar, garlic and oregano. Season with salt and pepper.
 2. Combine the tomatoes, chickpeas, bell pepper, cucumber, olives, parsley, onion, capers and scallions in a large bowl. Toss with the dressing.
 3. Cut the pita into 1-inch pieces. Toss with 1 tbsp olive oil and salt. Heat an 8-inch skillet over medium heat and toast the pita for about 5 minutes, tossing often, until golden. Transfer to a bowl and reserve the skillet.
@@ -451,6 +480,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - 5 medium potatoes, boiled
 - 1 cup finely chopped tomatoes
 - 1 cup finely chopped onions, plus remaining onion for serving
@@ -474,6 +504,7 @@ Recipes on rotation
 - Water: 1 cup for soaking chilies, ½ cup for garlic water, 1½ cups for bhaji
 
 ### Method
+
 1. Deseed the Kashmiri chilies and soak in 1 cup boiling water. Grind into a paste; the grinding step makes the later chili-paste instruction explicit.
 2. Grind the garlic with ½ cup water to make garlic water.
 3. Peel and mash the boiled potatoes. Finely chop the onions, tomatoes, green chilies and capsicum. Mash the boiled beetroot with the vegetables; its use is made explicit because the supplied method does not name it again.
@@ -494,6 +525,7 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - 2 tsp ghee
 - 1 tsp cumin seeds
 - ½ tsp rai (mustard seeds)
@@ -513,6 +545,7 @@ Recipes on rotation
 - 4 cups water
 
 ### Method
+
 1. Cook on high pressure, then allow a natural pressure release. Pressure-cooking duration, sauté sequence and salt amount were not supplied.
 The short method is preserved without inventing a pressure-cooking time. Contains dairy from ghee; hing blends may contain wheat.
 
@@ -524,12 +557,14 @@ Not yet calculated.
 Recipes on rotation
 
 ### Ingredients
+
 - 3¼ cups (425 g) all-purpose flour, plus extra for shaping
 - 2 tsp fine sea salt or 1½ tsp table salt
 - ½ tsp active dry yeast or ¼ tsp instant yeast
 - 1½ cups warm water (about 110°F)
 
 ### Method
+
 1. Mix: Stir the flour, salt and yeast together in a large bowl. Add the warm water and stir until evenly combined with no large streaks of flour. The dough should look loose and shaggy.
 2. Rise: Cover the bowl with plastic wrap or beeswrap. Rest at room temperature for 12–18 hours.
 3. Shape: Transfer the dough to a well-floured surface. Fold the outer edges up and into the center several times until the dough feels tighter and holds a round shape. Sprinkle with extra flour as needed. Lightly flour the top, then flip onto parchment paper with the smooth side up. Shape into an even circle, lightly flour again and cover loosely.
@@ -547,6 +582,7 @@ Not supplied.
 Recipes on rotation
 
 ### Ingredients
+
 - 3¼ cups (430 g) all-purpose flour, plus extra for shaping
 - 2 tsp fine sea salt
 - 1 tsp honey or granulated sugar
@@ -554,6 +590,7 @@ Recipes on rotation
 - 1⅓ cups warm water (about 110°F)
 
 ### Method
+
 1. Mix: Stir together the flour, salt, sugar (if using) and yeast in a large bowl. Add the warm water and honey (if using instead of sugar). Stir until evenly mixed with no large flour streaks. The dough should be loose and shaggy.
 2. Rise: Cover with plastic wrap or beeswrap. Rest at room temperature for 1 hour, until doubled in size.
 3. Shape: Transfer the dough to a well-floured surface. Fold the outer edges up and into the center several times until the dough feels tighter and holds a round shape. Sprinkle with extra flour as needed. Lightly flour the top, then flip onto parchment paper with the smooth side up. Shape into an even circle, lightly flour again and cover loosely.
@@ -565,3 +602,37 @@ Author credit supplied: Ali. Alternate version supplied with No Knead Bread (Ove
 
 ### Nutrition
 Not supplied.
+
+## Indian Onion Masala (Instant Pot)
+Single: about 5¼ cups · Double: about 10½ cups · Triple: about 15¾ cups (estimated)
+Recipes on rotation
+
+Source: [Ashley, My Heart Beets — Indian Onion Masala](https://myheartbeets.com/indian-onion-masala/)
+
+### Ingredients
+
+| Ingredient | Single (1×) | Double (2×) | Triple (3×) |
+| --- | --- | --- | --- |
+| Neutral oil | ½ cup | 1 cup | 1½ cups |
+| Yellow onions, diced | 2 lb (about 6) | 4 lb (about 12) | 6 lb (about 18) |
+| Garlic, chopped | 1 head (about 12 cloves) | 2 heads (about 24 cloves) | 3 heads (about 36 cloves) |
+| Ginger, chopped | 2-inch piece | 4-inch piece | 6-inch piece |
+| Roma tomatoes, chopped | 2 lb (about 9) | 4 lb (about 18) | 6 lb (about 27) |
+| OR canned diced tomatoes, including juice | 2 × 14.5-oz cans | 4 × 14.5-oz cans | 6 × 14.5-oz cans |
+| Water | ¼ cup | ½ cup | ¾ cup |
+| Ground coriander | 3 tbsp | 6 tbsp (⅜ cup) | 9 tbsp (½ cup + 1 tbsp) |
+| Paprika | 1 tbsp | 2 tbsp | 3 tbsp |
+| Ground cumin | ½ tsp | 1 tsp | 1½ tsp |
+| Turmeric | ½ tsp | 1 tsp | 1½ tsp |
+| Cayenne | ¼ tsp | ½ tsp | ¾ tsp |
+
+### Method
+
+1. On Sauté (highest heat), heat oil; brown onions 15–20 minutes, stirring as needed.
+2. Stir in ginger and garlic; cook 1–2 minutes. Add tomatoes; cook 3–5 minutes. Add water, scraping the bottom clean.
+3. Mix in spices. Seal; pressure-cook on High for 5 minutes. Allow natural pressure release.
+4. Blend to your preferred texture. Cool; refrigerate, then freeze in ¼-cup portions.
+Choose fresh OR canned tomatoes, not both. Weights are more reliable than vegetable counts. Salt is not listed in the source. Double/triple amounts and yields are calculated; evaporation affects yield. Larger quantities may need separate batches: stay below your cooker's maximum-fill line. Keep the 5-minute pressure time per batch; sautéing and pressurizing may take longer.
+
+### Nutrition
+Not calculated.
