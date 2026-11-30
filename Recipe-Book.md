@@ -1,5 +1,5 @@
 # My Recipe Book
-20 selected recipes. Updated November 4, 2026.
+21 selected recipes. Updated November 4, 2026.
 ## Contents
 - Chicken & vegetable meatballs
 - Roasted tomato, sweet potato & pepper sauce
@@ -21,6 +21,7 @@
 - Faster (2-Hour) No Knead Bread
 - Indian Onion Masala (Instant Pot)
 - Chicken Bhuna Masala (Instant Pot)
+- Ammachi’s chicken and potato curry with coconut
 
 ## Chicken & vegetable meatballs
 25 meatballs
@@ -672,3 +673,45 @@ Use the Indian Onion Masala already in this collection: 1¼ cups equals five ¼-
 
 ### Nutrition
 Not supplied.
+
+## Ammachi’s chicken and potato curry with coconut
+2½ lb chicken batch; servings not specified
+Recipes on rotation
+
+### Ingredients
+
+- 2½ lb chicken, cut into 1-inch pieces
+- 3 tbsp oil
+- 1 tsp fennel seeds, coarsely crushed
+- 1 handful curry leaves
+- 1 medium red onion, thinly sliced
+- 6 garlic cloves, lightly pounded (not a paste)
+- 1 small tomato, roughly chopped
+- ½ tsp turmeric powder
+- 2½ tsp chili powder
+- 1½ tsp coriander powder
+- 1 tsp Kashmiri chili powder, for color
+- Salt, to taste
+- 4 small potatoes, quartered
+- ½ cup water, plus more as needed
+- Fresh cilantro, to finish
+- COCONUT PASTE: ½ cup fresh or frozen grated coconut
+- COCONUT PASTE: 1 tsp fennel seeds
+- COCONUT PASTE: 1 tbsp chopped red onion
+- COCONUT PASTE: A splash of water, for blending
+
+### Method
+
+1. Prepare the coconut paste. Blend the coconut, fennel, and onion with a splash of water until smooth. Set aside.
+2. Bloom the aromatics. Heat the oil in a wide, heavy-bottomed pan over medium heat. Add the crushed fennel and curry leaves and cook until fragrant and sizzling.
+3. Brown the onion. Add the sliced onion and cook, stirring occasionally, until deep golden brown. Take your time here, as this builds the base of the curry.
+4. Add the garlic. Stir in the pounded garlic and cook for about 30 seconds, until fragrant.
+5. Sear the chicken. Add the chicken and cook, stirring, until it turns opaque and begins to release its juices. Do not add spices until the juices have come out.
+6. Season. Stir in the tomato, then the turmeric, chili powder, coriander powder, Kashmiri chili powder, and salt. Mix until the chicken is evenly coated.
+7. Simmer. Add the potatoes and ½ cup water. Cover and cook until the chicken and potatoes are nearly tender.
+8. Finish with coconut. Stir in the coconut paste and simmer for 5 minutes. Ammachi cautions against cooking it longer, as the coconut should stay fresh and creamy.
+9. Rest and serve. Garnish with cilantro and let the curry rest for a couple of minutes before serving.
+User-supplied recipe; descriptive title added for the collection. Chicken cut (breast/thigh; bone-in/boneless), serving count and total cooking time were not specified. Ingredient amounts and cooking sequence preserved; spelling corrected.
+
+### Nutrition
+Not calculated.
