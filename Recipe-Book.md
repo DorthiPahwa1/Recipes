@@ -1,5 +1,5 @@
 # My Recipe Book
-19 selected recipes. Updated November 4, 2026.
+20 selected recipes. Updated November 4, 2026.
 ## Contents
 - Chicken & vegetable meatballs
 - Roasted tomato, sweet potato & pepper sauce
@@ -20,6 +20,7 @@
 - No Knead Bread (Overnight Version)
 - Faster (2-Hour) No Knead Bread
 - Indian Onion Masala (Instant Pot)
+- Chicken Bhuna Masala (Instant Pot)
 
 ## Chicken & vegetable meatballs
 25 meatballs
@@ -636,3 +637,38 @@ Choose fresh OR canned tomatoes, not both. Weights are more reliable than vegeta
 
 ### Nutrition
 Not calculated.
+
+## Chicken Bhuna Masala (Instant Pot)
+1½ lb chicken batch; servings not specified
+Recipes on rotation
+
+Source: [Ashley, My Heart Beets — Chicken Bhuna Masala](https://myheartbeets.com/chicken-bhuna-masala/#wprm-recipe-container-10771)
+
+### Ingredients
+
+- ¼ cup oil
+- WHOLE SPICES: 4 cloves
+- WHOLE SPICES: 3 green cardamom pods
+- WHOLE SPICES: 1 black cardamom pod
+- WHOLE SPICES: ½ tsp cumin seeds
+- WHOLE SPICES: ½ star anise
+- 1½ lb boneless, skinless chicken thighs, quartered
+- 1 tsp ground coriander
+- 1 tsp salt
+- ¼ tsp cayenne
+- 1¼ cups onion masala, frozen or thawed
+- ADD LATER: 1 tbsp ghee
+- ADD LATER: 1 onion, chunked
+- ADD LATER: 1 tsp garam masala
+- Cilantro, for garnish
+
+### Method
+
+1. Heat oil on Sauté for 1 minute. Toast whole spices until aromatic. Add chicken; sauté 1–2 minutes. Stir in coriander, salt and cayenne; cook 1 minute.
+2. Place onion masala on top without stirring. Seal and pressure-cook on High for 5 minutes, then quick-release.
+3. Set Sauté to highest heat. Add ghee, onion chunks and garam masala. Reduce for 11–12 minutes: stir sparingly initially, then frequently as liquid evaporates to prevent scorching. Stop when thick masala coats the chicken.
+4. Finish with cilantro and serve.
+Use the Indian Onion Masala already in this collection: 1¼ cups equals five ¼-cup portions. Source uses no added water in a 6-quart Instant Pot; suggests 1 tbsp if needed to reach pressure. Contains dairy (ghee).
+
+### Nutrition
+Not supplied.
