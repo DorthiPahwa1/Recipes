@@ -1,5 +1,5 @@
 # My Recipe Book
-21 selected recipes. Updated November 4, 2026.
+22 selected recipes. Updated November 4, 2026.
 ## Contents
 - Chicken & vegetable meatballs
 - Roasted tomato, sweet potato & pepper sauce
@@ -22,6 +22,7 @@
 - Indian Onion Masala (Instant Pot)
 - Chicken Bhuna Masala (Instant Pot)
 - Ammachi’s chicken and potato curry with coconut
+- Instant Pot chili — beef and chicken
 
 ## Chicken & vegetable meatballs
 25 meatballs
@@ -715,3 +716,44 @@ User-supplied recipe; descriptive title added for the collection. Chicken cut (b
 
 ### Nutrition
 Not calculated.
+
+## Instant Pot chili — beef and chicken
+Single: about 4–6 servings · Double: about 8–12 (estimated)
+Recipes on rotation
+
+Source: [Amy + Jacky — Instant Pot Chili (adapted)](https://www.pressurecookrecipes.com/instant-pot-chili/)
+
+### Ingredients
+
+| Ingredient | Single (1×) | Double (2×) |
+| --- | --- | --- |
+| Ground beef | ½–¾ lb | 1–1½ lb |
+| Ground chicken | ½–¾ lb | 1–1½ lb |
+| Onion, diced | 1 medium | 2 medium |
+| Garlic, minced | 4 cloves | 8 cloves |
+| Kidney beans, drained/rinsed | 2 × 19-oz (540-ml) cans | 4 × 19-oz (540-ml) cans |
+| Tomato paste | 3 tbsp | 6 tbsp |
+| Canned crushed tomatoes, with juice | 14 oz | 28 oz |
+| Chili powder | 1–2 tbsp | 2–4 tbsp |
+| Ground cumin | 1 tbsp | 2 tbsp |
+| Dried oregano | 1 tsp | 2 tsp |
+| Olive oil | 1 tbsp | 2 tbsp |
+| Unsalted chicken stock | 1 cup | 2 cups |
+| Fish sauce (or soy sauce) | 2 tbsp | 4 tbsp |
+| Soy sauce | 1 tbsp | 2 tbsp |
+| Unsweetened cocoa | 1 tsp | 2 tsp |
+| Apple cider vinegar, optional | 1 tbsp | 2 tbsp |
+| Brown sugar, salt, black pepper | To taste | To taste |
+| Optional lime, jalapeño, green onions | To serve | To serve |
+
+### Method
+
+1. On Sauté More, heat oil; brown seasoned meats, reserving released juices.
+2. Combine stock, fish sauce, soy sauce and cocoa. Sauté onion, garlic and dry spices with meat for 5 minutes.
+3. Deglaze thoroughly with part of the stock mixture. Return juices; add remaining stock mixture and beans. Stir.
+4. Layer tomato paste and crushed tomatoes on top; leave unstirred. Pressure-cook on High 10 minutes; let pressure release naturally.
+5. Simmer on Sauté if needed. Adjust sugar, salt, pepper and optional vinegar; add toppings.
+Your changes: half the original canned tomatoes; equal beef/chicken by weight. Total meat: 1–1½ lb single, 2–3 lb double; use matching amounts of each meat. Tomato paste unchanged. Use gluten-free soy sauce/tamari for wheat-free cooking; dairy toppings omitted. Brown doubled meat in batches; pressure time stays 10 minutes. Stay within your cooker's fill limit; split batches if needed. Adapted quantities have not been kitchen-tested.
+
+### Nutrition
+Not recalculated for this adaptation.
